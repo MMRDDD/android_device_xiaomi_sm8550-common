@@ -300,6 +300,7 @@ PRODUCT_PACKAGES += \
     CarrierConfigOverlayCommon \
     DeviceAsWebcamResCommon \
     FrameworkResOverlayCommon \
+    NcmTetheringOverlay \
     SystemUIOverlayCommon \
     SettingsOverlayCommon \
     TelephonyOverlayCommon \
